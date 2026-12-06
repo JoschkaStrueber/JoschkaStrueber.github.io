@@ -49,5 +49,7 @@ permalink: /resume/
 
 ## Skills
 
-- **Languages:** Python (proficient), R, C++, Java, SQL (basic)
-- **Libraries:** verl, vLLM, PyTorch, Numpy, Pandas, Scikit-Learn
+- **LLM Training:** PyTorch, torch.distributed, verl, vLLM, Hugging Face Transformers & Datasets, lm-eval-harness, Weights & Biases
+- **Infrastructure:** SLURM, Apptainer, Git, GitHub Actions, pytest
+- **Programming:** Python (proficient)
+- **Languages:** German (native), English (fluent), French (beginner), Indonesian (beginner)
