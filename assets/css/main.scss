@@ -289,6 +289,12 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 0.5rem;
 }
 
+.pub-legend {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
 .pub-links {
   display: flex;
   flex-wrap: wrap;

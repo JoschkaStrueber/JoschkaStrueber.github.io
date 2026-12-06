@@ -14,6 +14,9 @@ permalink: /resume/
 ## Experience
 - **PhD Student** with Prof. Dr. Matthias Bethge, Tübingen AI Center at the Eberhard Karls Universität Tübingen (July 2024 -- now) 
 
+- **Lecturer** for [LLM Engineering](https://llm.strueber.dev/), Eberhard Karls Universität Tübingen (Winter Semester 2026/27)
+  - Designed and teach a new lecture on building and engineering large language models for about 40 students
+
 - **Teaching Assistant** for Prof. Dr. Zeynep Akata, Eberhard Karls Universität Tübingen (Apr. 2023 -- July 2023)
   - Corrected, graded and presented solutions of exercises for Introduction to Machine Learning
 
