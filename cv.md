@@ -4,6 +4,8 @@ title: Resume
 permalink: /resume/
 ---
 
+📄 [Download my CV as PDF]({{ '/assets/Joschka_Strueber_CV.pdf' | relative_url }})
+
 ## Education
 
 - **MSc Machine Learning** (GPA 1.0), Eberhard Karls Universität Tübingen (2021 -- 2024 )
@@ -29,6 +31,12 @@ permalink: /resume/
 
 - **Teaching Assistant** for Prof. Dr. Klaus Hinrichs and Prof. Dr. Jan Vahrenhold, Westfälische Wilhelms-Universität Münster (Apr. 2017 -- Sep. 2018)
   - Corrected, graded and presented solutions of exercises for CS I and II
+
+## Honors
+
+- **Deutschlandstipendium** (Germany's national merit scholarship), University of Tübingen, sponsored by Amazon (2021 -- 2023)
+- **Deutschlandstipendium**, Westfälische Wilhelms-Universität Münster, during my B.Sc. and M.Sc. (2015 -- 2020)
+- **Contributed oral talk** at the ICML 2025 Workshop on Assessing World Models
 
 ## Volunteer Experience
 
